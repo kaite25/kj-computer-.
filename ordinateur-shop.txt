@@ -1,0 +1,8 @@
+/ordinateur-shop
+│── index.html
+│── produits.html
+│── a-propos.html
+│── contact.html
+│── panier.html
+│── style.css
+│── script.js
